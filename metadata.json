@@ -1,0 +1,6 @@
+{
+  "name": "Valmax Bank — Modern Digital Banking & Treasury Dashboard",
+  "description": "High-fidelity modern digital banking and corporate treasury dashboard with card balances, multi-curve payment statistics, upcoming subscription bills, team budget structure, and fast transfers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
